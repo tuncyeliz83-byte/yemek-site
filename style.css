@@ -1,0 +1,44 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5dc;
+text-align:center;
+}
+
+nav{
+background:black;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-size:18px;
+}
+
+header{
+padding:40px;
+}
+
+h1{
+color:red;
+}
+
+.kartlar{
+display:flex;
+justify-content:center;
+gap:40px;
+}
+
+.kart{
+background:white;
+padding:10px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+.kart img{
+width:200px;
+border-radius:10px;
+}
